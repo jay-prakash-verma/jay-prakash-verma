@@ -1,6 +1,6 @@
   # Hii, I'm Jay Prakash Verma 👋
 <p align="center">
-<img href="C:\Users\JAYP1\OneDrive\Desktop\0002.png">
+<img src="C:\Users\JAYP1\OneDrive\Desktop\0002.png">
   </p>
 
 
