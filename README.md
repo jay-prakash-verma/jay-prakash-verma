@@ -1,5 +1,12 @@
 ## Hi there 👋
+<p align="center">
+<img href="C:\Users\JAYP1\OneDrive\Desktop\0002.png">
+  </p>
 
+  # Hii, I'm Jay Prakash Verma 👋
+  **Aspiring QA Engineer| Automation Testing | Manual Testing | API Testing | Core Java | Performance Testing | Database Testing**
+
+I'm an MCA student at ABES Engineering College, Ghaziabad, with a BCA degree in Computer Applications. I'm interested in software quality assurance, test case design, bug identification and automation testing, and I'm looking for an entry-level QA / QA Intern role.
 <!--
 **jay-prakash-verma/jay-prakash-verma** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
