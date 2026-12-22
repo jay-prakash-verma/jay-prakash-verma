@@ -1,6 +1,6 @@
   # Hii, I'm Jay Prakash Verma 👋
 <p align="center">
-<img src="C:\Users\JAYP1\OneDrive\Desktop\0002.png">
+<img src="0002.png">
   </p>
 
 
@@ -54,14 +54,11 @@ A web-based college attendance system with Admin, Teacher and Student roles. Tea
 |:---:|:---:|
 | <img src="01-home.png" alt="Home page" width="400"> | <img src="02-admin-dashboard.png" alt="Admin dashboard" width="400"> |
 
-| Teacher Dashboard (Face Verification Attendance) |
-|:---:|
-| <img src="03-teacher-dashboard.png" alt="Teacher dashboard" width="500"> |
+| Teacher Dashboard (Face Verification Attendance) | Set Attendance Time |
+|:---:|:--:|
+| <img src="03-teacher-dashboard.png" alt="Teacher dashboard" width="500"> |<img src="04-set-attendance-time.png" alt="Time Set" width="500"> |
 
 
-| Set Attendance Time |
-|:---:|
-| <img src="04-set-attendance-time.png" alt="Time Set" width="500"> |
 
 
 ---
