@@ -7,13 +7,13 @@
   **Aspiring QA Engineer| Automation Testing | Manual Testing | API Testing | Core Java | Performance Testing | Database Testing**
 
 I'm an MCA student at ABES Engineering College, Ghaziabad, with a BCA degree in Computer Applications. I'm interested in software quality assurance, test case design, bug identification and automation testing, and I'm looking for an entry-level QA / QA Intern role.
-<!--
+
 **jay-prakash-verma/jay-prakash-verma** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 📍 Ghaziabad, Uttar Pradesh, India
 📧 jayp14312@gmail.com
 
----
+
 
 ## 🛠️ Skills
 
@@ -62,3 +62,32 @@ A web-based college attendance system with Admin, Teacher and Student roles. Tea
 | Set Attendance Time |
 |:---:|
 | <img src="04-set-attendance-time.png" alt="Time Set" width="500"> |
+
+
+---
+
+## 🎓 Education
+
+- **MCA**: ABES Engineering College, Ghaziabad (currently pursuing)
+- **BCA**: Bachelor of Computer Applications
+
+---
+
+## 📜 Certifications
+
+- Guided Learning Experience, AI 2026-27: Edunet Foundation
+- Getting Started with Artificial Intelligence: IBM SkillsBuild
+
+---
+
+## 🌐 Connect with me
+
+[![LinkedIn ](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN-ID)
+[![CodeChef](https://img.shields.io/badge/CodeChef-5B4638?style=flat&logo=codechef&logoColor=white)](https://www.codechef.com/users/YOUR-CODECHEF-ID)
+[![HackerRank](https://img.shields.io/badge/HackerRank-2EC866?style=flat&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/YOUR-HACKERRANK-ID)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:jayp14312@gmail.com)
+
+---
+
+⭐ Thanks for visiting my profile!
+
